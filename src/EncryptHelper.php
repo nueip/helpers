@@ -194,7 +194,7 @@ class EncryptHelper
     }
 
     /**
-     * Encrypt Nueip
+     * Encrypt NUEIP
      *
      * @param  string   $string
      * @return string
@@ -216,7 +216,7 @@ class EncryptHelper
     }
 
     /**
-     * Decrypt Nueip
+     * Decrypt NUEIP
      *
      * @param  string   $string
      * @return string
